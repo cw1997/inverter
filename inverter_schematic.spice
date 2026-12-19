@@ -1,0 +1,6 @@
+.subckt inverter A Y VDD VSS
+
+XP Y A VDD VDD sky130_fd_pr__pfet_01v8 W=1.2 L=0.15
+XN Y A VSS VSS sky130_fd_pr__nfet_01v8 W=0.6 L=0.15
+
+.ends inverter

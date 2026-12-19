@@ -1,0 +1,125 @@
+magic
+tech sky130A
+timestamp 1797546086
+<< nwell >>
+rect 0 370 550 660
+<< nmos >>
+rect 330 100 345 160
+<< pmos >>
+rect 330 450 345 570
+<< ndiff >>
+rect 220 139 330 160
+rect 220 122 262 139
+rect 279 122 330 139
+rect 220 100 330 122
+rect 345 139 460 160
+rect 345 122 412 139
+rect 429 122 460 139
+rect 345 100 460 122
+<< pdiff >>
+rect 220 519 330 570
+rect 220 502 262 519
+rect 279 502 330 519
+rect 220 450 330 502
+rect 345 519 460 570
+rect 345 502 412 519
+rect 429 502 460 519
+rect 345 450 460 502
+<< ndiffc >>
+rect 262 122 279 139
+rect 412 122 429 139
+<< pdiffc >>
+rect 262 502 279 519
+rect 412 502 429 519
+<< psubdiff >>
+rect 50 139 130 170
+rect 50 122 82 139
+rect 99 122 130 139
+rect 50 90 130 122
+<< nsubdiff >>
+rect 50 519 130 570
+rect 50 502 82 519
+rect 99 502 130 519
+rect 50 450 130 502
+<< psubdiffcont >>
+rect 82 122 99 139
+<< nsubdiffcont >>
+rect 82 502 99 519
+<< poly >>
+rect 330 570 345 605
+rect 330 325 345 450
+rect 305 304 370 325
+rect 305 287 327 304
+rect 344 287 370 304
+rect 305 265 370 287
+rect 330 160 345 265
+rect 330 65 345 100
+<< polycont >>
+rect 327 287 344 304
+<< locali >>
+rect 65 519 115 535
+rect 65 502 82 519
+rect 99 502 115 519
+rect 65 485 115 502
+rect 245 519 295 535
+rect 245 502 262 519
+rect 279 502 295 519
+rect 245 485 295 502
+rect 395 519 445 535
+rect 395 502 412 519
+rect 429 502 445 519
+rect 310 304 365 320
+rect 310 287 327 304
+rect 344 287 365 304
+rect 310 270 365 287
+rect 395 304 445 502
+rect 395 287 412 304
+rect 429 287 445 304
+rect 65 139 115 155
+rect 65 122 82 139
+rect 99 122 115 139
+rect 65 105 115 122
+rect 245 139 295 155
+rect 245 122 262 139
+rect 279 122 295 139
+rect 245 105 295 122
+rect 395 139 445 287
+rect 395 122 412 139
+rect 429 122 445 139
+rect 395 105 445 122
+<< viali >>
+rect 82 502 99 519
+rect 262 502 279 519
+rect 327 287 344 304
+rect 412 287 429 304
+rect 82 122 99 139
+rect 262 122 279 139
+<< metal1 >>
+rect 45 519 300 535
+rect 45 502 82 519
+rect 99 502 262 519
+rect 279 502 300 519
+rect 45 485 300 502
+rect 45 304 365 320
+rect 45 287 327 304
+rect 344 287 365 304
+rect 45 270 365 287
+rect 395 304 535 320
+rect 395 287 412 304
+rect 429 287 535 304
+rect 395 270 535 287
+rect 45 139 300 155
+rect 45 122 82 139
+rect 99 122 262 139
+rect 279 122 300 139
+rect 45 105 300 122
+<< labels >>
+rlabel metal1 490 275 525 315 3 Y
+port 2 e signal output
+rlabel metal1 150 490 180 530 1 VDD
+port 3 n power bidirectional
+rlabel metal1 150 110 180 150 5 VSS
+port 4 s ground bidirectional
+rlabel metal1 50 275 80 315 7 A
+port 1 w signal input
+<< end >>
